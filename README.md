@@ -83,7 +83,7 @@ const myPage = await notion.dataSources.query({
 
 ### Handling errors
 
-If the API returns an unsuccessful response, the returned `Promise` rejects with a `APIResponseError`.
+If the API returns an unsuccessful response, the returned `Promise` rejects with an `APIResponseError`.
 
 The error contains properties from the response, and the most helpful is `code`. You can compare `code` to the values in the `APIErrorCode` object to avoid misspelling error codes.
 
